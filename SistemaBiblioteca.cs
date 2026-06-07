@@ -8,7 +8,7 @@ using System.Collections.Generic;
 class SistemaBiblioteca
 {
     // -------------------------------------------------------
-    // 1. VETOR - Nomes dos livros (tamanho ampliado para 200)
+    // 1. VETOR - Nomes dos livros 
     // -------------------------------------------------------
     static string[] nomesLivros = new string[200];
     static int totalLivros = 0;
@@ -229,7 +229,7 @@ class SistemaBiblioteca
     }
 
     // ============================================================
-    //   MENU PRINCIPAL  ← CORRIGIDO para bater com o switch
+    //   MENU PRINCIPAL  
     // ============================================================
     static void MostrarMenu()
     {
@@ -703,7 +703,7 @@ class SistemaBiblioteca
     //   HELPERS VISUAIS
     // ============================================================
 
-    // Garante que a string caiba na coluna; trunca com "..." se necessário
+    
     static string Truncar(string s, int max)
     {
         if (s == null) return "".PadRight(max);
